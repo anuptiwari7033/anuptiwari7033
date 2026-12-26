@@ -67,8 +67,14 @@ Splits a complex request into smaller tasks and gives each one to a specialised 
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anuptiwari7033&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics for anuptiwari7033">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuptiwari7033&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anuptiwari7033&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anuptiwari7033&theme=github" alt="GitHub statistics for anuptiwari7033">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anuptiwari7033&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anuptiwari7033&theme=github" alt="Languages used across repositories">
+  </picture>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=anuptiwari7033&hide_border=true&theme=transparent" alt="GitHub contribution streak">
