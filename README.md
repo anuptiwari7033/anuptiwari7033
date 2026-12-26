@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anup_Tiwari-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/anup-tiwari-106835305)
 [![LeetCode](https://img.shields.io/badge/LeetCode-anuptiwari-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anuptiwari/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-at241707-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/at241707)
-[![Email](https://img.shields.io/badge/Email-anuptiwari7033%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuptiwari7033@gmail.com)
+[![Email](https://img.shields.io/badge/Email-anuptiwari7022%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuptiwari7022@gmail.com)
 
 </div>
 
@@ -88,6 +88,6 @@ I'm a Computer Science undergraduate at **KIET Group of Institutions, Ghaziabad*
 
 **Let's Connect**
 
-[Email](mailto:anuptiwari7033@gmail.com) &nbsp;•&nbsp; [LinkedIn](https://www.linkedin.com/in/anup-tiwari-106835305) &nbsp;•&nbsp; [Portfolio](https://noble-bell.vercel.app) &nbsp;•&nbsp; [LeetCode](https://leetcode.com/u/anuptiwari/)
+[Email](mailto:anuptiwari7022@gmail.com) &nbsp;•&nbsp; [LinkedIn](https://www.linkedin.com/in/anup-tiwari-106835305) &nbsp;•&nbsp; [Portfolio](https://noble-bell.vercel.app) &nbsp;•&nbsp; [LeetCode](https://leetcode.com/u/anuptiwari/)
 
 </div>
